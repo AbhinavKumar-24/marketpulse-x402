@@ -1,0 +1,15 @@
+{
+  "name": "@marketpulse/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@marketpulse/analytics": "file:../../packages/analytics",
+    "@marketpulse/shared": "file:../../packages/shared",
+    "express": "^4.21.2",
+    "zod": "^3.24.1"
+  }
+}

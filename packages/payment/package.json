@@ -1,0 +1,5 @@
+{
+  "name": "@marketpulse/payment",
+  "private": true,
+  "type": "module"
+}

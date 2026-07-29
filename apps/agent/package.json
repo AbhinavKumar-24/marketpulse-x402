@@ -1,0 +1,5 @@
+{
+  "name": "@marketpulse/agent",
+  "private": true,
+  "type": "module"
+}
